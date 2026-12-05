@@ -90,12 +90,12 @@ def student_delete(request, pk):
 
 <img width="942" height="682" alt="Screenshot 2026-12-05 202124" src="https://github.com/user-attachments/assets/453c1cd1-7e8f-4f0a-bde8-6762b7b2b9a5" />
 
+
+
+
 <img width="952" height="450" alt="Screenshot 2026-12-05 202656" src="https://github.com/user-attachments/assets/6020e853-8b99-477e-8ecc-161c79581b4c" />
 
 <img width="922" height="632" alt="Screenshot 2026-12-05 202637" src="https://github.com/user-attachments/assets/ce7c6066-e6f5-440e-a2e6-acc3c1a5e8f8" />
-
-
-
 ## RESULT
 
 A Django-based CRUD web application was successfully developed to perform Create, Read, Update, and Delete operations on student records using SQLite as the backend database.
