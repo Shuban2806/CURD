@@ -83,10 +83,15 @@ def student_delete(request, pk):
 ## OUTPUT
 
 <img width="932" height="606" alt="Screenshot 2026-12-05 201505" src="https://github.com/user-attachments/assets/a3affa0c-ca3b-4e66-ac78-b668e363ec56" />
+
 <img width="950" height="452" alt="Screenshot 2026-12-05 201841" src="https://github.com/user-attachments/assets/92857479-1dad-47e6-a01f-51d28449a6b3" />
+
 <img width="965" height="525" alt="Screenshot 2026-12-05 202529" src="https://github.com/user-attachments/assets/d094a587-0f52-47a2-9f8f-d545fac91147" />
+
 <img width="942" height="682" alt="Screenshot 2026-12-05 202124" src="https://github.com/user-attachments/assets/453c1cd1-7e8f-4f0a-bde8-6762b7b2b9a5" />
+
 <img width="952" height="450" alt="Screenshot 2026-12-05 202656" src="https://github.com/user-attachments/assets/6020e853-8b99-477e-8ecc-161c79581b4c" />
+
 <img width="922" height="632" alt="Screenshot 2026-12-05 202637" src="https://github.com/user-attachments/assets/ce7c6066-e6f5-440e-a2e6-acc3c1a5e8f8" />
 
 
